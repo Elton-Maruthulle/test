@@ -1,0 +1,184 @@
+/* TeacherDashboard.css */
+
+.teacher-dashboard {
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #fdf9f0;
+  padding: 1rem;
+}
+
+.teacher-dashboard h2 {
+  font-size: 2rem;
+  color: #3c3c3c;
+  text-shadow: 1px 1px #eee;
+  margin-bottom: 1rem;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tabs button {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.tabs button.active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.tabs button:not(.active) {
+  background-color: #e5e7eb;
+  color: #333;
+}
+
+.tabs button:hover {
+  transform: scale(1.05);
+}
+
+.dashboard-tab {
+  border: 2px solid #f0e6d2;
+  border-radius: 12px;
+  padding: 1rem;
+  background: linear-gradient(145deg, #fffdf5, #f9f6ec);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.notifications input,
+.notifications textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #ddd1b3;
+  border-radius: 8px;
+  background-color: #fffefa;
+  font-family: 'Courier New', Courier, monospace;
+  transition: all 0.2s ease;
+}
+
+.notifications input:focus,
+.notifications textarea:focus {
+  outline: none;
+  border-color: #34d399;
+  box-shadow: 0 0 5px rgba(52,211,153,0.4);
+}
+
+.notifications button {
+  background-color: #10b981;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.notifications button:hover {
+  background-color: #059669;
+  transform: scale(1.05);
+}
+
+.notifications ul li {
+  border-bottom: 1px solid #f0e6d2;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.notifications ul li p {
+  margin: 0.1rem 0;
+}
+
+.back-to-classes {
+  margin-top: 1rem;
+  background-color: #e5e7eb;
+  color: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.back-to-classes:hover {
+  background-color: #d1d5db;
+  transform: scale(1.05);
+}
+
+/* Tabs container */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; /* spacing between buttons */
+  margin-bottom: 20px;
+}
+
+/* Tab buttons */
+.tabs button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 25px; /* pill shape */
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  color: white;
+}
+
+/* Colors for each tab */
+.tabs button:nth-child(1) { background: #34d399; } /* Students - green */
+.tabs button:nth-child(2) { background: #3b82f6; } /* Questions - blue */
+.tabs button:nth-child(3) { background: #f59e0b; } /* Assessments - amber */
+.tabs button:nth-child(4) { background: #ef4444; } /* Homework - red */
+.tabs button:nth-child(5) { background: #8b5cf6; } /* Feedback - purple */
+.tabs button:nth-child(6) { background: #10b981; } /* Analytics - teal */
+.tabs button:nth-child(7) { background: #f97316; } /* Notifications - orange */
+
+/* Active tab hover/selected effect */
+.tabs button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Active tab */
+.tabs button.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transform: translateY(-2px);
+}
+/* Classes Grid */
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Individual class card */
+.class-card {
+  padding: 1.5rem;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  text-align: center;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.class-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+/* Responsive */
+@media (max-width: 700px) {
+  .tabs {
+    flex-direction: column;
+  }
+}

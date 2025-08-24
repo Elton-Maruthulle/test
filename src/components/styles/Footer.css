@@ -1,0 +1,20 @@
+.footer {
+  background: linear-gradient(145deg, #fffdf5, #f9f6ec); /* soft paper color */
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-top: 2px solid #f0e6d2;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+  font-family: 'Courier New', Courier, monospace;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.footer p {
+  margin: 0.3rem 0;
+  text-shadow: 0.5px 0.5px #eee;
+  transition: color 0.2s ease;
+}
+
+.footer p:hover {
+  color: #333;
+}

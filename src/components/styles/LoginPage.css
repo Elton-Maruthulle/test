@@ -1,0 +1,127 @@
+/* Only affect login page */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fdf9f0; /* soft paper color */
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.login-page .login-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.login-page .login-card {
+  border: 2px solid #f0e6d2;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 2rem;
+  width: 350px;
+  background: linear-gradient(145deg, #fffdf5, #f9f6ec); /* soft vintage paper */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 350px;
+}
+
+.login-page .login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.login-page .login-card h2 {
+  font-size: 1.6rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+  text-shadow: 0.5px 0.5px #eee;
+  text-align: center;
+}
+
+.login-page .login-card input {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd1b3;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fffefa;
+  transition: border 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.login-page .login-card input:focus {
+  outline: none;
+  border-color: #34d399;
+  box-shadow: 0 0 5px rgba(52,211,153,0.4);
+  transform: scale(1.02);
+}
+
+.login-page .google-btn {
+  background-color: #4285F4;
+  color: white;
+  width: 100%;
+  padding: 0.75rem 0;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-page .google-btn:hover {
+  background-color: #357ae8;
+  transform: scale(1.05);
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.2);
+}
+
+.login-page .student-btn {
+  background-color: #ef4444;
+  color: white;
+  width: 100%;
+  padding: 0.75rem 0;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-page .student-btn:hover {
+  background-color: #dc2626;
+  transform: scale(1.05);
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.2);
+}
+
+.login-page .error-msg {
+  color: #b91c1c;
+  font-weight: bold;
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.login-page .login-title {
+  width: 100%;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #3c3c3c;
+  text-shadow: 1px 1px #eee;
+}
+
+@media (max-width: 700px) {
+  .login-page .login-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .login-page .login-card {
+    width: 90%;
+    min-height: auto;
+  }
+}

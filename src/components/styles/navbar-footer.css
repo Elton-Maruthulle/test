@@ -1,0 +1,74 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(145deg, #fffdf5, #f9f6ec);
+  padding: 0.8rem 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-bottom: 2px solid #f0e6d2;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.8rem;
+  color: #444;
+  text-shadow: 1px 1px #eee;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #f0e6d2;
+  transform: scale(1.05);
+}
+
+.nav-btn {
+  background-color: #ef4444;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-btn:hover {
+  background-color: #dc2626;
+  transform: scale(1.05);
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(145deg, #fffdf5, #f9f6ec);
+  text-align: center;
+  padding: 1rem;
+  border-top: 2px solid #f0e6d2;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 2rem;
+}
+
+.footer p {
+  margin: 0.2rem 0;
+}

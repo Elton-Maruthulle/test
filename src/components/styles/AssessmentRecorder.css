@@ -1,0 +1,112 @@
+.assessment-recorder {
+  background: #faf9f6;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 2rem auto;
+  max-width: 800px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  font-family: "Georgia", serif;
+}
+
+.assessment-recorder h2 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.assessment-recorder h3 {
+  font-size: 1.2rem;
+  margin: 1rem 0 0.5rem;
+  color: #444;
+}
+
+.assessment-recorder select {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fffefc;
+  transition: all 0.2s ease-in-out;
+}
+
+.assessment-recorder select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+.question-list {
+  max-height: 400px;
+  overflow-y: auto;
+  margin-top: 0.5rem;
+}
+
+.dropdown-header,
+.dropdown-subheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eee;
+  padding: 0.6rem;
+  border-radius: 6px;
+  margin: 0.4rem 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.dropdown-subheader {
+  background: #f8f8f8;
+  margin-left: 1rem;
+}
+
+.question-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #fffefc;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.6rem;
+  margin: 0.4rem 0 0.4rem 1.5rem;
+  font-size: 0.95rem;
+}
+
+.question-checkbox input {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.toggle-btn {
+  background: #e0f2fe;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  margin-left: 1.5rem;
+  cursor: pointer;
+}
+
+.toggle-btn:hover {
+  background: #bae6fd;
+}
+
+.btn-save {
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  background: #10b981;
+  color: white;
+  margin-top: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-save:hover {
+  background: #059669;
+}

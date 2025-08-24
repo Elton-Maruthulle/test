@@ -1,0 +1,18 @@
+/* global.css or App.css */
+.app {
+  background-color: #fffdf5; /* off-white paper color */
+  font-family: 'Courier New', Courier, monospace; /* handwritten/classroom vibe */
+  color: #333;
+}
+
+main {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Add subtle background texture if you want a paper effect */
+body {
+  background-image: url('/images/paper-texture.png'); /* optional */
+  background-size: cover;
+  background-repeat: repeat;
+}

@@ -1,0 +1,92 @@
+/* styles/StudentHomeworkManager.css */
+
+/* Container */
+div {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Headings */
+h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Select dropdown */
+select {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 0.5rem;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+/* Student box */
+.border {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #f9f9f9;
+}
+
+/* Checkbox list */
+input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+/* Question list */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 1rem;
+}
+
+li {
+  padding: 0.25rem 0;
+}
+
+/* Textareas */
+textarea {
+  width: 100%;
+  min-height: 60px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  resize: vertical;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+/* Buttons */
+button {
+  background-color: #2563eb; /* Blue */
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  select,
+  textarea,
+  button {
+    font-size: 0.9rem;
+  }
+}

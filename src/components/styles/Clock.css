@@ -1,0 +1,20 @@
+/* Clock.css */
+.clock {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.5rem;
+  color: #ef4444; /* vibrant red to match your style */
+  background: linear-gradient(145deg, #fffdf5, #f9f6ec);
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  width: fit-content;
+  margin-bottom: 1rem;
+  user-select: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.clock:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}

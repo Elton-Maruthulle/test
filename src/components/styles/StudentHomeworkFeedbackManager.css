@@ -1,0 +1,268 @@
+.feedback-manager {
+  background: #faf9f6;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  font-family: "Georgia", serif;
+}
+
+.feedback-manager h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.feedback-manager h3 {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+  color: #444;
+}
+
+.feedback-manager select {
+  padding: 0.6rem 0.8rem;
+  margin-top: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #fffefc;
+  transition: all 0.2s ease-in-out;
+}
+
+.feedback-manager select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+.feedback-manager .homework-card {
+  background: #fffefc;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.feedback-manager .homework-card p {
+  margin: 0.2rem 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.feedback-manager ul {
+  margin-left: 1rem;
+  padding-left: 0.5rem;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.feedback-manager textarea {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+  padding: 0.6rem;
+  font-size: 0.95rem;
+  resize: vertical;
+}
+
+.feedback-manager textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+.feedback-manager input[type="file"] {
+  margin-top: 0.5rem;
+}
+
+.feedback-manager .btn-save {
+  display: inline-block;
+  margin-top: 0.6rem;
+  background: #2563eb;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.feedback-manager .btn-save:hover {
+  background: #1e40af;
+}
+
+.feedback-manager .teacher-file {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.feedback-manager .teacher-file a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.feedback-manager .teacher-file a:hover {
+  text-decoration: underline;
+}
+.feedback-manager {
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.student-select select {
+  border: 1px solid #ccc;
+  padding: 0.4rem;
+  border-radius: 6px;
+  margin-left: 0.5rem;
+}
+
+.completed-homework-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 600px; /* Show 3 cards at a time approx */
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.completed-homework-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.questions-list {
+  margin-left: 1rem;
+  max-height: 80px;
+  overflow-y: auto;
+}
+
+.view-submission-btn {
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: background-color 0.2s;
+}
+
+.view-submission-btn:hover {
+  background-color: #2563eb;
+}
+
+.feedback-section textarea {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 0.3rem;
+}
+
+.save-feedback-btn {
+  margin-top: 5px;
+  background-color: #10b981;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.save-feedback-btn:hover {
+  background-color: #059669;
+}
+
+.teacher-file button {
+  margin-left: 5px;
+}
+.grade-input {
+  width: 100%;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.teacher-grade {
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.badge-section {
+  margin: 1rem 0;
+  padding: 0.8rem;
+  border: 1px dashed #aaa;
+  border-radius: 8px;
+  background: #fffefc;
+}
+
+.badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge {
+  background: #facc15;
+  color: #333;
+  padding: 0.3rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge-input {
+  padding: 0.4rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-right: 0.5rem;
+}
+
+.give-badge-btn {
+  background-color: #f59e0b;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.give-badge-btn:hover {
+  background-color: #d97706;
+}
+.badges-display {
+  margin: 1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.badge {
+  background: #f3f4f6;
+  border: 1px solid #ddd;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+

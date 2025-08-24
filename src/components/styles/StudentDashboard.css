@@ -1,0 +1,192 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap');
+
+/* Body */
+body {
+  background-color: #fdf6e3;
+  background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+  background-repeat: repeat;
+  font-family: 'Roboto Slab', serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Logout Button */
+.logout-button {
+  background-color: #ef4444;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.logout-button:hover {
+  transform: scale(1.05);
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+/* Dashboard Title */
+.dashboard-title {
+  font-family: 'Shadows Into Light', cursive;
+  font-size: 2rem;
+  margin: 16px 0;
+  color: #5a3e36;
+}
+
+/* Sections */
+.section-card {
+  background-color: #fff8dc;
+  border: 1px solid #e0d5c9;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 3px 3px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.15);
+}
+
+.section-title {
+  font-family: 'Shadows Into Light', cursive;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: #5a3e36;
+}
+
+.section-content {
+  margin-top: 8px;
+}
+
+/* Homework Cards */
+.homework-card {
+  background-color: #fff;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.homework-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 3px 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Scrollable Content */
+.scrollable-content {
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.scrollable-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollable-content::-webkit-scrollbar-thumb {
+  background-color: #bfa18b;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.button {
+  background-color: #d4a373;
+  color: #fff;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Badges */
+.badges-container {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.badge-card {
+  background-color: #ffe7b3;
+  padding: 8px;
+  border-radius: 6px;
+  text-align: center;
+  min-width: 100px;
+}
+
+.badge-title {
+  font-weight: bold;
+  color: #8b5e3c;
+}
+
+.badge-desc {
+  font-size: 0.85rem;
+}
+
+/* Virtual Mentor Messages */
+.mentor-messages {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #3b3b3b;
+}
+
+/* Fade-in Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeIn 0.6s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Notifications */
+.notif-title {
+  font-weight: bold;
+}
+
+.notif-message {
+  font-size: 0.9rem;
+  color: #333;
+}
+.view-submission-button {
+  display: inline-block;
+  background-color: #34d399;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.view-submission-button:hover {
+  background-color: #2bb673;
+  transform: scale(1.05);
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
